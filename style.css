@@ -1,0 +1,103 @@
+/* Reset & Base Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f0f4f8;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Main Card Containers */
+#instructionsContainer,
+#questionsContainer,
+#resultsContainer {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 500px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+}
+
+/* Headings & Text */
+h1 {
+  font-size: 1.5rem;
+  color: #1e293b;
+  margin-bottom: 16px;
+}
+
+#instructionsContainer p {
+  font-size: 1rem;
+  color: #475569;
+  line-height: 1.6;
+  margin-bottom: 10px;
+  padding-left: 12px;
+  border-left: 3px solid #3b82f6;
+}
+
+/* Option Buttons */
+.btn {
+  display: block;
+  width: 100%;
+  padding: 14px 18px;
+  margin-bottom: 12px;
+  font-size: 1rem;
+  text-align: left;
+  color: #1e293b;
+  background-color: #ffffff;
+  border: 2px solid #cbd5e1;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.1s ease, border-color 0.2s ease;
+}
+
+.btn:hover {
+  border-color: #3b82f6;
+  transform: translateY(-1px);
+}
+
+.btn:last-child {
+  margin-bottom: 0;
+}
+
+/* Results Section */
+#resultsContainer {
+  text-align: center;
+}
+
+#results {
+  font-size: 2rem;
+  color: #2563eb;
+  margin-top: 10px;
+}
+
+/* Start / Next / Reset Button */
+#startBtn {
+  width: 100%;
+  max-width: 500px;
+  padding: 14px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #2563eb;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+  transition: background-color 0.2s ease;
+}
+
+#startBtn:hover {
+  background-color: #1d4ed8;
+}

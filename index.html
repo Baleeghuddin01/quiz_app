@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Section 1: Instructions -->
+    <div id="instructionsContainer">
+        <h1>Instructions:</h1>
+        <p>For every correct answer you will get 2 marks.</p>
+        <p>For every wrong answer you will lose 1 mark.</p>
+        <p>Total duration of an exam is 10 minutes.</p>
+        
+    </div>
+
+    <!-- Section 2: Questions (Moved outside) -->
+    <div id="questionsContainer">
+        <h1 id="quest">Question?</h1>
+        <button class="btn">option 1</button>
+        <button class="btn">option 2</button>
+        <button class="btn">option 3</button>
+        <button class="btn">option 4</button>
+    </div>
+
+    <div id="resultsContainer">
+        <h1>Result</h1>
+        <h1 id="results"></h1>
+    </div>
+    <button id="startBtn">Start</button>
+
+    <script src="index.js"></script>
+</body>
+</html>
